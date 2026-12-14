@@ -1,0 +1,3 @@
+- insert:
+    - id: dsh-server-manager
+      name: '@local/dsh-server-manager'

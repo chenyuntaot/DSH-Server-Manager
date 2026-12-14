@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Background servers",
+    "description": "Adds a Background tab to the right of Chat and Trajectory. It lists listening project processes in two groups, WSL and Windows, with name and port. End task stops that process. System services and IDE processes are not listed."
+  }
+}
